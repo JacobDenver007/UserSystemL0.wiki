@@ -97,3 +97,25 @@
   "newpwd": "string"
 }
 ```
+
+#### 7.1 修改用户手机号
+> 请求方式：POST  
+> [resetuserphone](#) 
+
+#### 7.2 请求参数
+|字段       |字段类型       |字段说明
+|------------|-----------|-----------
+|username       |string        |用户名
+|pwd       |string        |密码
+|oldphonenum       |string        |旧手机号
+|newphonenum       |string        |新手机号
+|verificationcode       |string        |验证码
+```json  
+{
+  "username": "string",
+  "pwd": "string",
+  "oldphonenum": "string",
+  "newphonenum": "string",
+  "verificationcode": "string"
+}
+```
