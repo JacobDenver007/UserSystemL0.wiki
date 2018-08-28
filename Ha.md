@@ -25,9 +25,9 @@
 |verificationcode       |string        |验证码
 ```json  
 {
-  "username": "string"，
-  "pwd": "string"，
-  "phonenum": "string"，
+  "username": "string"
+  "pwd": "string"
+  "phonenum": "string"
   "verificationcode": "string"
 }
 ```
