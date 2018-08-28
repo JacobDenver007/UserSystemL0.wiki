@@ -79,3 +79,21 @@
   "newusername": "string"
 }
 ```
+
+#### 6.1 修改用户密码
+> 请求方式：POST  
+> [resetuserpwd](#) 
+
+#### 6.2 请求参数
+|字段       |字段类型       |字段说明
+|------------|-----------|-----------
+|username       |string        |用户名
+|oldpwd       |string        |旧密码
+|newpwd       |string        |新密码
+```json  
+{
+  "username": "string",
+  "oldpwd": "string",
+  "newpwd": "string"
+}
+```
