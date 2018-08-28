@@ -60,6 +60,6 @@
 ```json  
 {
   "username": "string",
-  "opcode": int64
+  "opcode": 0
 }
 ```
