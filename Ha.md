@@ -60,6 +60,22 @@
 ```json  
 {
   "username": "string",
-  "opcode": 0
+  "opcode": 1
+}
+```
+
+#### 5.1 修改用户名
+> 请求方式：POST  
+> [resetusername](#) 
+
+#### 5.2 请求参数
+|字段       |字段类型       |字段说明
+|------------|-----------|-----------
+|oldusername       |string        |旧用户名
+|newusername       |string        |新用户名
+```json  
+{
+  "oldusername": "string",
+  "newusername": "string"
 }
 ```
