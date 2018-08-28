@@ -47,3 +47,19 @@
   "pwd": "string"
 }
 ```
+
+#### 4.1 注销用户
+> 请求方式：POST  
+> [suspenduser](#) 
+
+#### 4.2 请求参数
+|字段       |字段类型       |字段说明
+|------------|-----------|-----------
+|username       |string        |用户名
+|opcode       |int64        |操作符，0代表恢复，1代表注销
+```json  
+{
+  "username": "string",
+  "opcode": int64
+}
+```
