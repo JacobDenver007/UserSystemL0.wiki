@@ -48,6 +48,9 @@
 }
 ```
 
+下面的接口需要在Header中添加token，如下：
+
+
 #### 4.1 注销用户
 > 请求方式：POST  
 > [suspenduser](#) 
