@@ -31,3 +31,19 @@
   "verificationcode": "string"
 }
 ```
+
+#### 3.1 登录
+> 请求方式：POST  
+> [signin](#) 
+
+#### 3.2 请求参数
+|字段       |字段类型       |字段说明
+|------------|-----------|-----------
+|username       |string        |用户名
+|pwd       |string        |密码
+```json  
+{
+  "username": "string",
+  "pwd": "string"
+}
+```
